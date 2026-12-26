@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shvet Dental | Dentist in Jagatpura, Jaipur</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#6e7f65;--deep:#36432f;--cream:#f8f5ee;--mist:#e6e9df;--gold:#c6a878}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{font:300 17px/1.7 Jost,sans-serif;background:var(--cream);color:var(--deep);padding-bottom:72px}
+img{width:100%;height:100%;object-fit:cover;display:block}
+h1,h2{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.1}
+h1{font-size:clamp(2.8rem,9vw,5.4rem)}h2{font-size:clamp(2.1rem,6vw,3.2rem);margin-bottom:24px}
+header{position:sticky;top:0;z-index:5;background:var(--sage);color:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:8px 6vw;box-shadow:0 2px 14px #0003}
+header img{width:88px;height:88px;border-radius:50%;border:2px solid var(--gold);transition:transform .4s}
+header img:hover{transform:rotate(-6deg) scale(1.06)}
+nav a{color:inherit;text-decoration:none;margin-left:18px;font-size:.95rem}
+section{padding:72px 6vw}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px;align-items:center}
+.hero{background:var(--sage);color:var(--cream)}
+.arch{aspect-ratio:4/5;max-height:560px;width:100%;max-width:440px;margin:auto;overflow:hidden;border-radius:999px 999px 12px 12px;border:1px solid var(--gold);background:var(--mist)}
+.arch img{animation:zoom 14s ease-out forwards}
+.tooth{width:90px;fill:none;stroke:var(--cream);stroke-width:4;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;animation:draw 2.4s .3s forwards}
+.rise{animation:rise 1s .5s both}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.btn{display:inline-block;background:var(--gold);color:var(--deep);border:0;border-radius:40px;padding:13px 28px;font:500 1rem Jost,sans-serif;text-decoration:none;cursor:pointer;margin:18px 10px 0 0;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.line{background:transparent;color:inherit;border:1px solid currentColor}
+.photo{height:320px;border-radius:12px;overflow:hidden;background:var(--mist)}
+ul{list-style:none;columns:2 260px;column-gap:40px}
+li button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #c9cfbf;padding:13px 0;font:400 1.05rem Jost,sans-serif;color:inherit;cursor:pointer;transition:padding .25s,color .25s}
+li button:hover,li button:focus-visible{padding-left:12px;color:var(--sage)}
+.book{background:var(--deep);color:var(--cream)}
+form{display:grid;gap:14px}
+label{display:grid;gap:4px;font-size:.95rem}
+input,select{width:100%;padding:12px;border:0;border-radius:8px;background:var(--cream);color:var(--deep);font:400 1rem Jost,sans-serif}
+.bar{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;background:var(--sage);box-shadow:0 -4px 18px #0003;animation:up .8s 1s both}
+.bar a,.bar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0;color:var(--cream);text-decoration:none;font:400 .82rem Jost,sans-serif;background:none;border:0;cursor:pointer}
+.bar a+a,.bar a+button{border-left:1px solid #fff4}
+.bar svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.bar a:hover svg,.bar button:hover svg{transform:scale(1.2)}
+.bar .wa svg{animation:pulse 2.4s infinite}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+.photo img{transform:scale(1.15);transition:transform 1.6s}
+.photo.in img{transform:none}
+.arch{animation:float 6s ease-in-out infinite}
+@keyframes up{from{transform:translateY(100%)}}
+@keyframes pulse{50%{transform:scale(1.18)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+footer{background:var(--sage);color:var(--cream);text-align:center;padding:36px 6vw}
+footer a{color:inherit}
+@media(max-width:600px){nav a:not(:last-child){display:none}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <a href="#top"><img src="images/dlogo.jpeg" alt="Shvet Dental"></a>
+  <nav><a href="#about">Clinic</a><a href="#services">Treatments</a><a href="#book">Book</a></nav>
+</header>
+
+<section class="hero grid" id="top">
+  <div>
+    <svg class="tooth" viewBox="0 0 100 110" aria-hidden="true"><path d="M30 70C5 45 2 8 27 8c10 0 15 8 25 8S70 4 82 8c22 8 10 45-4 62-8 12-8 28-18 34M28 62l18 34C52 70 62 55 78 48"/></svg>
+    <div class="rise">
+      <h1>Your Smile, Our Expertise.</h1>
+      <p>Personalized care. Advanced treatments. Beautiful, lasting results.</p>
+      <a class="btn" href="#book">Book appointment</a>
+      <a class="btn line" href="tel:+919119146982">Call 91191-46982</a>
+    </div>
+  </div>
+  <div class="arch"><img src="images/dhero.jpeg" alt="A healthy smile"></div>
+</section>
+
+<section class="grid" id="about">
+  <div>
+    <h2>Care for the whole family</h2>
+    <p>Comprehensive oral healthcare for children, adults and families, with quality care, personalized attention and modern dentistry.</p>
+  </div>
+  <div class="photo"><img src="images/reception.jpeg" alt="Reception at Shvet Dental"></div>
+  <div class="photo"><img src="images/treatmentroom.jpeg" alt="Treatment room"></div>
+</section>
+
+<section id="services" style="background:var(--mist)">
+  <h2>Treatments and services</h2>
+  <p style="margin-bottom:16px">Tap a treatment to book it.</p>
+  <ul id="list"></ul>
+</section>
+
+<section class="book grid" id="book">
+  <div>
+    <h2>Book your appointment</h2>
+    <p>Fill in your details and send the request on WhatsApp. The clinic will confirm your time.</p>
+    <div class="photo" style="margin-top:24px"><img src="images/smile.jpeg" alt="Close-up of a bright smile"></div>
+  </div>
+  <form id="form">
+    <label>Your name<input name="n" required></label>
+    <label>Phone number<input name="p" type="tel" pattern="[0-9+ \-]{10,15}" required></label>
+    <label>Treatment<select name="t" id="pick"></select></label>
+    <label>Preferred date<input name="d" type="date" id="date" required></label>
+    <label>Preferred time<select name="s"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+    <button class="btn">Send booking on WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <p>Shree Ram Vihar, B-50, Jagatpura,<br>Shri Kishanpura, Jaipur, Rajasthan</p>
+  <button class="btn dir" type="button">Get directions</button>
+</footer>
+
+<div class="bar">
+  <button class="dir" type="button"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Directions</button>
+  <a class="wa" href="https://wa.me/919119146982?text=Hello%20Shvet%20Dental" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+  <a href="tel:+919119146982"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+</div>
+
+<script>
+const services=['Advanced Dental Care','Root Canal Therapy (RCT)','Dental Implants','Aligners / Invisalign','Smile Design / Veneers','Full Mouth Rehabilitation','Teeth Cleaning & Polishing','Cosmetic Fillings','Gums Treatment','Minor Oral Surgery','Night / Sport Guards','Retainers','Pedodontics (Children)','Teeth Whitening','Orthodontics'];
+const list=document.getElementById('list'),pick=document.getElementById('pick');
+services.forEach(s=>{
+  pick.add(new Option(s));
+  const li=document.createElement('li'),b=document.createElement('button');
+  b.textContent=s;
+  b.onclick=()=>{pick.value=s;document.getElementById('book').scrollIntoView()};
+  li.append(b);list.append(li);
+});
+const now=new Date();
+document.getElementById('date').min=new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById('form').onsubmit=e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const msg=`Hello Shvet Dental, I want to book an appointment.\nName: ${f.get('n')}\nPhone: ${f.get('p')}\nTreatment: ${f.get('t')}\nDate: ${f.get('d')}\nTime: ${f.get('s')}`;
+  location.href='https://wa.me/919119146982?text='+encodeURIComponent(msg);
+};
+const MAP_LINK=''; // PASTE YOUR GOOGLE MAPS LINK BETWEEN THE QUOTES
+document.querySelectorAll('.dir').forEach(b=>b.onclick=()=>{if(MAP_LINK)window.open(MAP_LINK,'_blank')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('section:not(.hero) h2,section:not(.hero) p,.photo,form,li,footer p').forEach((el,i)=>{el.classList.add('reveal');if(el.tagName=='LI')el.style.transitionDelay=(i%2)*.12+'s';io.observe(el)});
+</script>
+</body>
+</html>
